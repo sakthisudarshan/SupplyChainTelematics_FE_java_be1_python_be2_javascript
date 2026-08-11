@@ -1,0 +1,9 @@
+{
+  "tool": "static-du-jacoco",
+  "language": "java",
+  "version": "21",
+  "project_type": "Java Frontend",
+  "run": {
+    "command": "bash run_static_du_jacoco.sh"
+  }
+}

@@ -1,0 +1,19 @@
+Default Baseline Branch: FE_java21_BE1_python312_BE2_nodejs22
+Total Version Branches: 675
+
+Sample Version Branches:
+ - FE_java8_BE1_python26_BE2_javascript1200
+ - FE_java8_BE1_python26_BE2_javascript1400
+ - FE_java8_BE1_python26_BE2_javascript1600
+ - FE_java8_BE1_python26_BE2_javascript1800
+ - FE_java8_BE1_python26_BE2_javascript2000
+ - FE_java8_BE1_python26_BE2_javascript2100
+ - FE_java8_BE1_python26_BE2_javascript2200
+ - FE_java8_BE1_python26_BE2_javascript2400
+ - FE_java8_BE1_python26_BE2_javascript2600
+ - FE_java8_BE1_python27_BE2_javascript1200
+ - FE_java8_BE1_python27_BE2_javascript1400
+ - FE_java8_BE1_python27_BE2_javascript1600
+ - FE_java8_BE1_python27_BE2_javascript1800
+ - FE_java8_BE1_python27_BE2_javascript2000
+ - FE_java8_BE1_python27_BE2_javascript2100

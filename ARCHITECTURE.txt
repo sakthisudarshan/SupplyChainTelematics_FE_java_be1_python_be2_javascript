@@ -1,0 +1,2 @@
+Real-World Domain Architecture (Enterprise Supply Chain Telematics & Fleet Management System):
+  backend1_python + backend2_javascript -> frontend_java

@@ -1,0 +1,9 @@
+{
+  "tool": "lizard",
+  "language": "javascript",
+  "version": "22.0.0",
+  "project_type": "JavaScript Backend2",
+  "run": {
+    "command": "bash run_lizard.sh"
+  }
+}

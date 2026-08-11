@@ -1,0 +1,9 @@
+{
+  "tool": "checkstyle",
+  "language": "java",
+  "version": "21",
+  "project_type": "Java Frontend",
+  "run": {
+    "command": "bash run_checkstyle.sh"
+  }
+}

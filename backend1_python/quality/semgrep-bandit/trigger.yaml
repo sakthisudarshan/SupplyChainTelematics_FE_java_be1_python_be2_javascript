@@ -1,0 +1,9 @@
+{
+  "tool": "semgrep-bandit",
+  "language": "python",
+  "version": "3.12",
+  "project_type": "Python Backend1",
+  "run": {
+    "command": "bash run_semgrep_bandit.sh"
+  }
+}

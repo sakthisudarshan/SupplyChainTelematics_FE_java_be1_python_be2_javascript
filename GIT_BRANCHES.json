@@ -1,0 +1,22 @@
+{
+  "repository_name": "SupplyChainTelematics_FE_java_be1_python_be2_javascript",
+  "default_baseline_branch": "FE_java21_BE1_python312_BE2_nodejs22",
+  "total_version_branches": 675,
+  "baseline_versions": {
+    "frontend": "java (21)",
+    "backend1": "python (3.12)",
+    "backend2": "javascript (22.0.0)"
+  },
+  "sample_version_branches": [
+    "FE_java8_BE1_python26_BE2_javascript1200",
+    "FE_java8_BE1_python26_BE2_javascript1400",
+    "FE_java8_BE1_python26_BE2_javascript1600",
+    "FE_java8_BE1_python26_BE2_javascript1800",
+    "FE_java8_BE1_python26_BE2_javascript2000",
+    "FE_java8_BE1_python26_BE2_javascript2100",
+    "FE_java8_BE1_python26_BE2_javascript2200",
+    "FE_java8_BE1_python26_BE2_javascript2400",
+    "FE_java8_BE1_python26_BE2_javascript2600",
+    "FE_java8_BE1_python27_BE2_javascript1200"
+  ]
+}

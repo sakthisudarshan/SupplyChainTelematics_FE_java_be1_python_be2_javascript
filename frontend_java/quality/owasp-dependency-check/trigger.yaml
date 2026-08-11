@@ -1,0 +1,9 @@
+{
+  "tool": "owasp-dependency-check",
+  "language": "java",
+  "version": "21",
+  "project_type": "Java Frontend",
+  "run": {
+    "command": "bash run_owasp_dependency_check.sh"
+  }
+}
