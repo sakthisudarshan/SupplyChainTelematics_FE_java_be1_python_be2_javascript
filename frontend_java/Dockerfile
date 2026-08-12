@@ -1,8 +1,8 @@
-ARG JAVA_VERSION=21
+ARG JAVA_VERSION=8
 FROM eclipse-temurin:${JAVA_VERSION}-jdk AS build
 WORKDIR /src
 COPY src ./src
-RUN javac --release ${JAVA_VERSION} -d out src/main/java/com/example/supplychaintelematics/resource/DomainResource.java
+RUN javac -source 8 -target 8 -d out src/main/java/com/example/supplychaintelematics/resource/DomainResource.java
 FROM eclipse-temurin:${JAVA_VERSION}-jre
 WORKDIR /app
 COPY --from=build /src/out ./out
