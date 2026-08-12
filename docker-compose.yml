@@ -1,14 +1,14 @@
 services:
   backend2_javascript:
-    build: {context: ./backend2_javascript, args: {NODE_VERSION: "24"}}
+    build: {context: ./backend2_javascript, args: {NODE_VERSION: "21"}}
     ports: ["5002:5002"]
   backend1_python:
-    build: {context: ./backend1_python, args: {PYTHON_VERSION: "3.11"}}
+    build: {context: ./backend1_python, args: {PYTHON_VERSION: "3.16"}}
     environment: ["BACKEND2_URL=http://backend2_javascript:5002"]
     ports: ["5001:5001"]
     depends_on: [backend2_javascript]
   frontend_java:
-    build: {context: ./frontend_java, args: {JAVA_VERSION: "21"}}
+    build: {context: ./frontend_java, args: {JAVA_VERSION: "8"}}
     environment: ["BACKEND1_URL=http://backend1_python:5001"]
     ports: ["3000:3000"]
     depends_on: [backend1_python]
