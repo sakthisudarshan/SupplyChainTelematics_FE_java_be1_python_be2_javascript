@@ -1,5 +1,1 @@
-{
-  "name": "supplychaintelematics-backend2-js",
-  "version": "1.0.0",
-  "type": "module"
-}
+{"name":"supply-chain-telematics","version":"1.0.0","private":true,"main":"server.js","scripts":{"start":"node server.js","test":"node test/app.test.js"},"engines":{"node":">=24 <25"}}

@@ -1,2 +1,1 @@
-import assert from 'assert';
-describe('App', () => { it('pass', () => assert(true)); });
+'use strict';var assert=require('assert'),app=require('../server');var r=app.analyze({vehicle_id:'V1',speed_kph:110,cargo_temp_c:4,distance_km:50});assert.strictEqual(r.alerts[0],'OVERSPEED');console.log('telematics test passed');process.exit(0);

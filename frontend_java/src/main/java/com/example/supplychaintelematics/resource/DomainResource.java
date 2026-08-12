@@ -1,4 +1,7 @@
 package com.example.supplychaintelematics.resource;
-import jakarta.ws.rs.*;
-@Path("/api/frontend")
-public class DomainResource { @GET public String get() { return "Java 21 SupplyChainTelematics frontend"; } }
+import com.sun.net.httpserver.*;import java.io.*;import java.net.*;import java.nio.charset.StandardCharsets;
+public final class DomainResource{
+ private static byte[] read(InputStream in)throws IOException{ByteArrayOutputStream out=new ByteArrayOutputStream();byte[]b=new byte[1024];int n;while((n=in.read(b))>=0)out.write(b,0,n);return out.toByteArray();}
+ private static void reply(HttpExchange e,int status,String type,byte[]body)throws IOException{e.getResponseHeaders().add("Content-Type",type);e.sendResponseHeaders(status,body.length);e.getResponseBody().write(body);e.close();}
+ public static void main(String[]a)throws Exception{final String backend=System.getenv().containsKey("BACKEND1_URL")?System.getenv("BACKEND1_URL"):"http://127.0.0.1:5001";HttpServer s=HttpServer.create(new InetSocketAddress(3000),0);s.createContext("/",new HttpHandler(){public void handle(HttpExchange e)throws IOException{String path=e.getRequestURI().getPath();if("/health".equals(path)){reply(e,200,"application/json","{\"status\":\"ok\",\"service\":\"frontend\"}".getBytes(StandardCharsets.UTF_8));return;}if(path.endsWith("/api/fleet/snapshot")&&"POST".equals(e.getRequestMethod())){HttpURLConnection c=(HttpURLConnection)new URL(backend+"/api/fleet/snapshot").openConnection();c.setDoOutput(true);c.setRequestMethod("POST");c.setRequestProperty("Content-Type","application/json");c.getOutputStream().write(read(e.getRequestBody()));reply(e,c.getResponseCode(),"application/json",read(c.getInputStream()));return;}String page="<!doctype html><h1>Enterprise Supply Chain Telematics & Fleet Management</h1><p>Fleet dashboard connected to shipment orchestration and telematics analytics.</p>";reply(e,200,"text/html",page.getBytes(StandardCharsets.UTF_8));}});s.start();}
+}
