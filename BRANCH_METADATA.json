@@ -1,0 +1,14 @@
+{
+  "branch": "FE_java17_BE1_python311_BE2_nodejs16",
+  "java_version": "17",
+  "python_version": "3.11",
+  "node_version": "16",
+  "javascript_runtime": "Node.js 16",
+  "frontend_status": "NOT RUNTIME VERIFIED",
+  "python_status": "VERIFIED",
+  "javascript_status": "NOT RUNTIME VERIFIED",
+  "integration_status": "NOT RUNTIME VERIFIED",
+  "docker_status": "NOT RUNTIME VERIFIED",
+  "overall_status": "PARTIALLY VERIFIED",
+  "notes": "Only JDK 21, CPython 3.11 and Node 24 were available; Docker unavailable."
+}
