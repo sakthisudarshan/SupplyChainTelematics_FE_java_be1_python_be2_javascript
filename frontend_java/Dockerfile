@@ -1,4 +1,4 @@
-ARG JAVA_VERSION=21
+ARG JAVA_VERSION=11
 FROM eclipse-temurin:${JAVA_VERSION}-jdk AS build
 WORKDIR /src
 COPY src ./src
