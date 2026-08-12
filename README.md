@@ -1,8 +1,11 @@
 # Enterprise Supply Chain Telematics & Fleet Management System
 
-**Repository / Branch Name**: `SupplyChainTelematics_FE_Java_21_BE1_Python_3.12_BE2_JavaScript_22.0.0`
-**Target Account**: `https://github.com/sakthisudarshan`
+## Version Matrix
 
-- Frontend: `frontend_java` (Java_21)
-- Backend 1: `backend1_python` (Python_3.12)
-- Backend 2: `backend2_javascript` (JavaScript_22.0.0)
+- Java frontend: 25 — NOT RUNTIME VERIFIED
+- Python Backend 1: 3.14 — NOT RUNTIME VERIFIED
+- JavaScript Backend 2: Node.js 21 — NOT RUNTIME VERIFIED
+- Integration: NOT RUNTIME VERIFIED
+- Branch: `FE_java25_BE1_python314_BE2_nodejs21`
+
+Connected workflow: fleet dashboard -> shipment orchestration -> vehicle telematics analytics. The golden placeholder APIs were corrected without changing the declared product.
