@@ -8,7 +8,7 @@ services:
     ports: ["5001:5001"]
     depends_on: [backend2_javascript]
   frontend_java:
-    build: {context: ./frontend_java, args: {JAVA_VERSION: "21"}}
+    build: {context: ./frontend_java, args: {JAVA_VERSION: "11"}}
     environment: ["BACKEND1_URL=http://backend1_python:5001"]
     ports: ["3000:3000"]
     depends_on: [backend1_python]
