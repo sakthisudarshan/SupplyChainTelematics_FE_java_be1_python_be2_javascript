@@ -1,9 +1,9 @@
 services:
   backend2_javascript:
-    build: {context: ./backend2_javascript, args: {NODE_VERSION: "24"}}
+    build: {context: ./backend2_javascript, args: {NODE_VERSION: "21"}}
     ports: ["5002:5002"]
   backend1_python:
-    build: {context: ./backend1_python, args: {PYTHON_VERSION: "3.11"}}
+    build: {context: ./backend1_python, args: {PYTHON_VERSION: "2.7"}}
     environment: ["BACKEND2_URL=http://backend2_javascript:5002"]
     ports: ["5001:5001"]
     depends_on: [backend2_javascript]
